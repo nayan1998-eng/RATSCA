@@ -1,0 +1,50 @@
+NAYAN MONI BORA
+ 	Bangalore, Karnataka, India    nbora0607@gmail.com    +91 9365032185    linkedin.com/in/nayan-bora
+Senior Software Engineer | Python | C | Perl | SQL | Linux | Kubernetes
+PROFESSIONAL SUMMARY
+Senior Backend Developer with 5+ years of experience building, enhancing, and optimizing backend modules, automation tools, database-driven workflows, and distributed data processing systems. Skilled in Python, C, Perl, Java, PostgreSQL, SQL, Linux, Kubernetes, Docker, REST APIs, CI/CD, debugging, performance tuning, and backend reliability engineering. Experienced in developing production-grade components, refactoring legacy modules, integrating databases, automating build and deployment workflows, and improving system maintainability across scalable backend environments.
+SKILLS
+Languages: Python, C, Perl, C++, Shell Scripting, SQL, Java
+Backend Development: Backend Services, REST APIs, FastAPI, Flask, Microservices, API Integration, JWT Authentication, OAuth2, Business Logic, Batch Processing, Data Transformation, Background Jobs
+Databases: PostgreSQL, MySQL, MariaDB, SQLAlchemy, Schema Design, SQL Queries, Joins, Indexing, Query Optimization, Data Validation
+Cloud, DevOps & Platforms: Linux, Kubernetes, Docker, Jenkins, GitLab CI/CD, Git, GitHub, Makefile, Grafana, JIRA, Postman, Swagger
+Engineering: Debugging, RCA, Performance Tuning, Refactoring, Unit Testing, Integration Testing, SDLC, Technical Design, Documentation
+EXPERIENCE
+Senior Software Engineer
+Infinite Computer Solutions	September 2024—Present, Bangalore, Karnataka, India
+•	Developed backend services and microservices-based components for high-volume data validation, transformation, rule execution, and workflow automation.
+•	Worked in Agile delivery model with sprint planning, task tracking, technical discussions, defect resolution, and release coordination.
+•	Trained 2 fresher engineers on project workflows, backend debugging, Linux operations, code understanding, and delivery processes.
+•	Coordinated day-to-day technical work for 3 engineers, including task breakdown, issue tracking, code-level guidance, and delivery follow-ups.
+•	Built Python, Perl, and C automation utilities that reduced manual validation, build, and deployment effort by 20%.
+•	Designed PostgreSQL schemas, optimized SQL queries, and integrated database access layers for backend modules and automation workflows.
+•	Improved backend reliability by optimizing execution logic, strengthening error handling, resolving defects, and tuning C, Perl, and Java modules.
+Associate I / Associate II / Professional I, Software Developer
+Capgemini Engineering	August 2021—September 2024, Kolkata, West Bengal, India 
+•	Developed backend modules using C, Perl, Shell, Java, SQL, and Linux for data processing, business rules, and workflow execution.
+•	Delivered 20 backend modules covering business logic, data validation, database rules, batch processing, and production-grade workflow execution.
+•	Implemented parsing logic, batch jobs, validation rules, and backend workflow enhancements for structured data processing.
+•	Built SQL-based backend recovery utilities to restore, validate, and reprocess 120,000+ records while maintaining data consistency.
+•	Developed PostgreSQL and MySQL queries for data validation, correction, reporting, and processing analysis.
+•	Validated backend components through unit testing, integration testing, defect resolution, and release-level quality checks.
+•	Collaborated with architects, developers, QA teams, and stakeholders to deliver stable backend software releases.
+PROJECTS
+Enterprise Backend Modernization
+•	Developed and modernized backend modules using C, Perl, Java, SQL, and Linux to improve maintainability, compatibility, and runtime performance.
+•	Integrated PostgreSQL with backend components through schema design, SQL validation, and database-backed processing logic.
+•	Enhanced data transformation flows by improving parsing logic, validation rules, error handling, and component-level execution behavior.
+•	Automated build, packaging, testing, and deployment workflows using Jenkins pipelines.
+•	Created component design notes, implementation plans, release documentation, and deployment guides for backend changes.
+JWT-Secured Backend API Platform
+•	Built a secure backend API platform using Python, FastAPI, Flask, PostgreSQL, and SQLAlchemy.
+•	Developed REST APIs for user authentication, CRUD operations, request validation, structured responses, and database-backed workflows.
+•	Implemented OAuth2 password flow, JWT token generation, protected routes, and authenticated user access.
+•	Integrated PostgreSQL using SQLAlchemy ORM and raw SQL for storage, retrieval, validation, and query execution.
+•	Structured the backend code using routes, schemas, database sessions, reusable service logic, and environment-based configuration.
+•	Tested authentication, authorization, API errors, response structure, and database scenarios using Postman and swagger.
+EDUCATION
+Bachelor of Technology in Electronics and Communication Engineering
+Assam Science and Technology University, Guwahati • CGPA: 8.99 • 2020
+CERTIFICATIONS & AWARDS
+Certifications: Full Stack Java, Kodnest, 2021 | AWS Cloud Technical Essentials, AWS, 2022 | Nokia L3 NM R22 Architect, Nokia, 2025
+Awards: Outstanding Delivery Award, Capgemini, 2022 | WOW Award, Capgemini, 2023
